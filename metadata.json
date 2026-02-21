@@ -1,0 +1,8 @@
+{
+  "name": "PriorCare",
+  "description": "An AI-powered healthcare application for severity-driven appointment scheduling, teleconsultation, and smart health management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
